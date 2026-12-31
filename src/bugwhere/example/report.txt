@@ -1,0 +1,8 @@
+Tall photos lie on their side after I export an album
+
+I took some photos holding my phone upright. In the album they look right. When I
+export the album to a zip and open the pictures on my laptop, every tall photo is
+lying on its side. Wide photos are fine.
+
+It only happens when I pick "smaller size" in the export window. With "original
+size" the pictures stay upright. I think it began after the last update.

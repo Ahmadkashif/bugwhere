@@ -1,0 +1,11 @@
+[
+ {"days_ago": 3, "message": "Make smaller copies faster when exporting an album", "files": ["lantern/images/shrink.py", "lantern/sharing/export.py"]},
+ {"days_ago": 9, "message": "Number the files inside the zip", "files": ["lantern/sharing/export.py"]},
+ {"days_ago": 16, "message": "Search by two words at once", "files": ["lantern/library/search.py"]},
+ {"days_ago": 24, "message": "Skip photos that were imported before", "files": ["lantern/library/importer.py", "lantern/library/store.py"]},
+ {"days_ago": 41, "message": "Fix tall phone photos lying on their side in the album page", "files": ["lantern/images/rotation.py", "lantern/images/thumbnails.py"]},
+ {"days_ago": 60, "message": "Links stop working after a week", "files": ["lantern/sharing/links.py"]},
+ {"days_ago": 88, "message": "Slow down password guessing", "files": ["lantern/web/login.py"]},
+ {"days_ago": 120, "message": "Pick a wide photo as the album cover", "files": ["lantern/library/albums.py"]},
+ {"days_ago": 150, "message": "Refuse mails that are too large", "files": ["lantern/sharing/mail.py"]}
+]

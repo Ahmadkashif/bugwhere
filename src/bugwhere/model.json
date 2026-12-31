@@ -1,0 +1,28 @@
+{
+ "projects": [
+  "aws/chalice",
+  "carpentries/amy",
+  "eth-brownie/brownie",
+  "falconry/falcon",
+  "gaphor/gaphor",
+  "getmoto/moto",
+  "iterative/dvc",
+  "kubernetes-client/python",
+  "pre-commit/pre-commit",
+  "python-discord/sir-lancebot",
+  "spesmilo/electrum",
+  "spikeinterface/spikeinterface",
+  "tweepy/tweepy"
+ ],
+ "reports": 276,
+ "weights": {
+  "text": 2.273,
+  "block": 2.495,
+  "title": 1.714,
+  "path": 1.188,
+  "named": 2.505,
+  "trace": 2.364,
+  "past": 1.927,
+  "busy": 0.223
+ }
+}

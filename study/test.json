@@ -1,0 +1,288 @@
+{
+ "projects": 14,
+ "reports": 289,
+ "named": 99,
+ "files_median": 98.0,
+ "table": {
+  "bugwhere": {
+   "1": 66.5,
+   "3": 86.5,
+   "5": 92.1,
+   "10": 95.7,
+   "5, file named in report": 99.4,
+   "5, not named": 88.5
+  },
+  "words in the file": {
+   "1": 47.8,
+   "3": 76.8,
+   "5": 83.4,
+   "10": 90.3,
+   "5, file named in report": 87.1,
+   "5, not named": 82.9
+  },
+  "words in file and path": {
+   "1": 53.1,
+   "3": 73.9,
+   "5": 81.6,
+   "10": 90.8,
+   "5, file named in report": 94.8,
+   "5, not named": 74.2
+  },
+  "named files first, then words": {
+   "1": 59.3,
+   "3": 83.1,
+   "5": 87.3,
+   "10": 93.0,
+   "5, file named in report": 99.4,
+   "5, not named": 81.1
+  },
+  "named files first, then best block": {
+   "1": 64.0,
+   "3": 83.3,
+   "5": 87.8,
+   "10": 94.3,
+   "5, file named in report": 99.4,
+   "5, not named": 81.8
+  }
+ },
+ "lead_top5": {
+  "words in the file": [
+   8.7,
+   2.6,
+   15.8
+  ],
+  "words in file and path": [
+   10.5,
+   4.8,
+   16.8
+  ],
+  "named files first, then words": [
+   4.8,
+   0.7,
+   9.3
+  ],
+  "named files first, then best block": [
+   4.3,
+   1.0,
+   8.7
+  ]
+ },
+ "lead_top1": {
+  "words in the file": [
+   18.7,
+   10.3,
+   27.6
+  ],
+  "words in file and path": [
+   13.4,
+   5.4,
+   22.4
+  ],
+  "named files first, then words": [
+   7.2,
+   -1.2,
+   15.2
+  ],
+  "named files first, then best block": [
+   2.4,
+   -4.3,
+   8.7
+  ]
+ },
+ "by_project": {
+  "conan-io/conan-center-index": {
+   "reports": 26,
+   "files": 527,
+   "bugwhere": 100.0,
+   "words in the file": 96.2,
+   "words in file and path": 100.0,
+   "named files first, then words": 100.0,
+   "named files first, then best block": 100.0
+  },
+  "couchers-org/couchers": {
+   "reports": 12,
+   "files": 79,
+   "bugwhere": 100.0,
+   "words in the file": 83.3,
+   "words in file and path": 75.0,
+   "named files first, then words": 91.7,
+   "named files first, then best block": 91.7
+  },
+  "databiosphere/toil": {
+   "reports": 30,
+   "files": 46,
+   "bugwhere": 93.3,
+   "words in the file": 96.7,
+   "words in file and path": 83.3,
+   "named files first, then words": 90.0,
+   "named files first, then best block": 90.0
+  },
+  "datafold/data-diff": {
+   "reports": 10,
+   "files": 71,
+   "bugwhere": 90.0,
+   "words in the file": 80.0,
+   "words in file and path": 90.0,
+   "named files first, then words": 80.0,
+   "named files first, then best block": 80.0
+  },
+  "docker/docker-py": {
+   "reports": 30,
+   "files": 53,
+   "bugwhere": 90.0,
+   "words in the file": 86.7,
+   "words in file and path": 90.0,
+   "named files first, then words": 86.7,
+   "named files first, then best block": 90.0
+  },
+  "ericsson/codechecker": {
+   "reports": 30,
+   "files": 112,
+   "bugwhere": 93.3,
+   "words in the file": 90.0,
+   "words in file and path": 80.0,
+   "named files first, then words": 90.0,
+   "named files first, then best block": 93.3
+  },
+  "keras-team/keras": {
+   "reports": 12,
+   "files": 387,
+   "bugwhere": 83.3,
+   "words in the file": 50.0,
+   "words in file and path": 66.7,
+   "named files first, then words": 66.7,
+   "named files first, then best block": 66.7
+  },
+  "khronosgroup/gltf-blender-io": {
+   "reports": 30,
+   "files": 80,
+   "bugwhere": 80.0,
+   "words in the file": 66.7,
+   "words in file and path": 56.7,
+   "named files first, then words": 76.7,
+   "named files first, then best block": 76.7
+  },
+  "mopidy/mopidy": {
+   "reports": 20,
+   "files": 94,
+   "bugwhere": 90.0,
+   "words in the file": 85.0,
+   "words in file and path": 90.0,
+   "named files first, then words": 85.0,
+   "named files first, then best block": 85.0
+  },
+  "netbox-community/netbox": {
+   "reports": 30,
+   "files": 498,
+   "bugwhere": 76.7,
+   "words in the file": 63.3,
+   "words in file and path": 60.0,
+   "named files first, then words": 63.3,
+   "named files first, then best block": 70.0
+  },
+  "pybuilder/pybuilder": {
+   "reports": 14,
+   "files": 66,
+   "bugwhere": 92.9,
+   "words in the file": 100.0,
+   "words in file and path": 85.7,
+   "named files first, then words": 92.9,
+   "named files first, then best block": 85.7
+  },
+  "spinnakermanchester/spinnfrontendcommon": {
+   "reports": 11,
+   "files": 213,
+   "bugwhere": 100.0,
+   "words in the file": 90.9,
+   "words in file and path": 81.8,
+   "named files first, then words": 100.0,
+   "named files first, then best block": 100.0
+  },
+  "twosixlabs/armory": {
+   "reports": 12,
+   "files": 173,
+   "bugwhere": 100.0,
+   "words in the file": 83.3,
+   "words in file and path": 83.3,
+   "named files first, then words": 100.0,
+   "named files first, then best block": 100.0
+  },
+  "vantage6/vantage6": {
+   "reports": 22,
+   "files": 125,
+   "bugwhere": 100.0,
+   "words in the file": 95.5,
+   "words in file and path": 100.0,
+   "named files first, then words": 100.0,
+   "named files first, then best block": 100.0
+  }
+ },
+ "left_out": {
+  "conan-io/conan-center-index": {
+   "past commits naming the report, removed": 0
+  },
+  "couchers-org/couchers": {
+   "past commits naming the report, removed": 4
+  },
+  "databiosphere/toil": {
+   "past commits naming the report, removed": 0
+  },
+  "datafold/data-diff": {
+   "past commits naming the report, removed": 0
+  },
+  "docker/docker-py": {
+   "past commits naming the report, removed": 0
+  },
+  "ericsson/codechecker": {
+   "past commits naming the report, removed": 0
+  },
+  "keras-team/keras": {
+   "past commits naming the report, removed": 0,
+   "fix touched only tests or new files": 1
+  },
+  "khronosgroup/gltf-blender-io": {
+   "past commits naming the report, removed": 2
+  },
+  "mopidy/mopidy": {
+   "past commits naming the report, removed": 0
+  },
+  "netbox-community/netbox": {
+   "past commits naming the report, removed": 0
+  },
+  "pybuilder/pybuilder": {
+   "past commits naming the report, removed": 1
+  },
+  "spinnakermanchester/spinnfrontendcommon": {
+   "past commits naming the report, removed": 0
+  },
+  "twosixlabs/armory": {
+   "past commits naming the report, removed": 0
+  },
+  "vantage6/vantage6": {
+   "past commits naming the report, removed": 5,
+   "fix touched only tests or new files": 1
+  }
+ },
+ "sureness": [
+  {
+   "said": 58.6,
+   "right": 80.8,
+   "reports": 73
+  },
+  {
+   "said": 82.8,
+   "right": 90.3,
+   "reports": 72
+  },
+  {
+   "said": 93.2,
+   "right": 94.4,
+   "reports": 72
+  },
+  {
+   "said": 98.6,
+   "right": 98.6,
+   "reports": 72
+  }
+ ]
+}
