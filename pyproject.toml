@@ -1,0 +1,23 @@
+[project]
+name = "bugwhere"
+version = "0.1.0"
+description = "Paste a bug report, get the files where the bug probably is"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+bugwhere = "bugwhere.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+study = ["pyarrow>=18", "numpy>=2"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bugwhere"]
